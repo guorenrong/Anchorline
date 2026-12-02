@@ -1,0 +1,6 @@
+{
+  "name": "Anchorline",
+  "description": "Visual workspace to capture AI agent interactions and track daily tasks, ideas, long-term sales outreach, and life goals until implemented.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
